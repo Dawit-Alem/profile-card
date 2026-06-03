@@ -1,0 +1,68 @@
+/* Simple CSS: colors placed directly in each rule */
+
+/* Page background and font */
+body {
+  margin: 0;
+  background-color: #ADD8E6;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card container styles */
+.profile-card {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 1px solid #c8c8c8;
+  border-radius: 14px;
+  background-color: #ffffff;
+  text-align: center; /* center everything inside the card */
+}
+
+/* Avatar: keep image from stretching */
+.profile-card .avatar {
+  display: block;
+  margin: 0 auto 8px;
+  width: 110px;         /* slightly smaller */
+  height: 110px;        /* square for circle */
+  object-fit: cover;    /* preserve aspect ratio and crop */
+  object-position: center 45%; /* adjust crop */
+  border-radius: 50%;   /* make it a circle */
+}
+
+/* Main heading */
+.name {
+  font-size: 40px;
+  color: #0B3D91;
+  text-align: center;
+}
+
+.name { margin: 6px 0 4px; }
+
+/* Subheading */
+.role {
+  font-size: 20px;
+  color: #666666;
+  text-align: center;
+}
+
+.role { margin: 0 0 10px; }
+
+/* Paragraph text */
+.bio {
+  font-size: 16px;
+  margin-top: 12px;
+}
+
+/* Remove bullets for lists inside the profile card */
+.profile-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+}
+
+.profile-card li {
+  margin: 6px 0;
+}
+
+.profile-card ul { text-align: center; }
+
